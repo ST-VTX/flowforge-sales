@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AIビジネスオペレーター — 毎朝、売上レポートが自動で届く</title>
+<style>
+  :root { --ink:#1a1a2e; --sub:#555; --acc:#e94560; --bg:#f6f6f9; --card:#fff; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:"Hiragino Kaku Gothic ProN","Meiryo",sans-serif; background:var(--bg); color:var(--ink); line-height:1.7; }
+  .wrap { max-width:720px; margin:0 auto; padding:24px 16px 80px; }
+  .hero { background:var(--ink); color:#fff; border-radius:16px; padding:36px 28px; margin-bottom:24px; }
+  .hero h1 { font-size:26px; margin-bottom:8px; }
+  .hero p { color:#c9c9dd; font-size:14px; }
+  .badge { display:inline-block; background:var(--acc); color:#fff; font-size:12px; padding:4px 12px; border-radius:99px; margin-bottom:14px; font-weight:bold; }
+  h2 { font-size:18px; margin:32px 0 12px; border-left:4px solid var(--acc); padding-left:10px; }
+  .card { background:var(--card); border-radius:12px; padding:20px; margin-bottom:14px; box-shadow:0 2px 8px rgba(0,0,0,.05); }
+  .card h3 { font-size:15px; margin-bottom:8px; }
+  ul { padding-left:20px; }
+  li { margin-bottom:6px; font-size:14px; }
+  .demo { background:#0f1115; color:#e6e6e6; border-radius:12px; padding:18px; font-family:Consolas,"Courier New",monospace; font-size:12.5px; white-space:pre-wrap; line-height:1.55; }
+  .price { display:flex; gap:12px; flex-wrap:wrap; }
+  .price .box { flex:1; min-width:180px; background:var(--card); border-radius:12px; padding:18px; text-align:center; box-shadow:0 2px 8px rgba(0,0,0,.05); }
+  .price .num { font-size:22px; font-weight:bold; color:var(--acc); }
+  .price .lbl { font-size:12px; color:var(--sub); }
+  .cta { background:var(--acc); color:#fff; text-align:center; padding:16px; border-radius:12px; font-size:16px; font-weight:bold; margin-top:28px; }
+  .foot { text-align:center; color:var(--sub); font-size:12px; margin-top:20px; }
+  .kicker { font-size:13px; color:#e94560; font-weight:bold; letter-spacing:.08em; margin-bottom:6px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="hero">
+    <div class="badge">24時間稼働 AI業務エージェント</div>
+    <h1>毎朝7時、売上レポートが<br>自動で届く仕組み</h1>
+    <p>「数字をまとめる作業」をゼロに。AIが分析して「今日やるべきこと」まで提案します。</p>
+  </div>
+
+  <h2>何ができるのか</h2>
+  <div class="card">
+    <h3>📊 毎朝、前日の数字が自動で届く</h3>
+    <ul>
+      <li>売上・注文件数・広告費・ROAS・返品数・新規顧客数を自動集計</li>
+      <li>AIが「今日のおすすめアクション」を1行で添えてくれる</li>
+      <li>担当者が朝に数字をまとめる時間が <b>ゼロ</b> になる</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h3>⚙️ 導入は最短1週間</h3>
+    <ul>
+      <li>お客様のデータ(CSV・Excel)を渡すだけ</li>
+      <li>あとは毎朝自動で動く。運用も自動</li>
+      <li>無料AIエンジンで動くので、月額コストも最小限</li>
+    </ul>
+  </div>
+
+  <h2>実際の出力(デモ実動)</h2>
+  <div class="demo" id="demo">==============================================
+📊 AIビジネスオペレーター 毎朝レポート
+生成時刻: 2026-08-18 01:02 (自動配信)
+==============================================
+  期間: 2026-08-10 ~ 2026-08-16
+  注文件数: 385
+  売上合計: ¥3,024,700
+  広告費合計: ¥365,000
+  ROAS: 8.29
+  返品数: 27
+  新規顧客数: 181
+  前日比売上: -5.5%
+----------------------------------------------
+[1] 一言サマリー:  
+「高ROAS（8.29）で効率的な広告運用を実現。ただし、前日比売上の-5.5%と返品数27に注意が必要です。」  
+
+[2] 注目ポイント:  
+1. 広告費365万円に対し、売上3024.7万円を達成し、ROASが8.29と好調。  
+2. 返品数が27件に増加（新規顧客181人中約15%）、品質や商品説明の見直しが必要。  
+
+[3] 今日のおすすめアクション:  
+「返品原因の分析と、商品ページの説明・画像の精査を早急に実施し、再発防止策を講じてください。」  
+
+（文字数: 198）
+==============================================
+※ このレポートは無料AIルート(NVIDIA NIM / Llama-3.3-Nemotron)で自動生成されました
+</div>
+  <p style="font-size:12px;color:#888;margin-top:6px;">※ これは架空データでのデモ出力です。お客様のデータでそのまま動きます。</p>
+
+  <h2>料金</h2>
+  <div class="price">
+    <div class="box">
+      <div class="lbl">初期導入</div>
+      <div class="num">15万円〜</div>
+      <div class="lbl">データ連携・設定込み</div>
+    </div>
+    <div class="box">
+      <div class="lbl">月額運用</div>
+      <div class="num">1万円〜</div>
+      <div class="lbl">規模により変動</div>
+    </div>
+  </div>
+
+  <div class="cta">「話だけ聞いてみたい」でもOK。5分でデモを見せます。</div>
+  <div class="foot">FlowForge 代表 高瀬恒一 / flowforge.office@gmail.com</div>
+
+</div>
+
+</body>
+</html>
